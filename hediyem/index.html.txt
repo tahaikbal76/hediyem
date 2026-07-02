@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sana Özel Bir Sürpriz</title>
+    <style>
+        body { 
+            text-align: center; 
+            font-family: 'Segoe UI', sans-serif; 
+            background: linear-gradient(135deg, #fce4ec, #f8bbd0); 
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            margin: 0;
+        }
+        h1 { color: #d81b60; }
+        .btn { 
+            display: inline-block; 
+            padding: 15px 30px; 
+            background: #d81b60; 
+            color: white; 
+            text-decoration: none; 
+            border-radius: 25px; 
+            margin-top: 20px; 
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h1>Seni Çok Seviyorum!</h1>
+    <p>Bu küçük sürpriz sadece senin için hazırlandı.</p>
+    <a href="BURAYA_VİDEO_VEYA_LİNK_GELECEK" class="btn">Sürprizi Gör</a>
+</body>
+</html>
